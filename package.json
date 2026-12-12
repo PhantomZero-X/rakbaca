@@ -1,0 +1,28 @@
+{
+  "name": "rakbaca",
+  "version": "0.1.0",
+  "private": true,
+  "description": "RakBaca — personal novel/manga/manhwa/donghua library with on-device imports plus a legal public-domain catalog. Next.js SSR.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test:parsers": "node --experimental-strip-types tests/parsers.test.mjs",
+    "secret-scan": "node scripts/secret-scan.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "next": "16.5.1",
+    "pdfjs-dist": "^4.10.38",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^5.9.3"
+  }
+}
